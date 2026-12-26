@@ -1,0 +1,30 @@
+1 ICON "app_icon.ico"
+
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEFLAGSMASK 0x3fL
+FILEFLAGS 0x0L
+FILEOS 0x40004L
+FILETYPE 0x1L
+FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "CompanyName", "ZUIXIIDE\0"
+            VALUE "FileDescription", "Ready or Not Tactical Map & TOC Command Console\0"
+            VALUE "FileVersion", "1.0.0.0\0"
+            VALUE "InternalName", "TOCOperatorConsole\0"
+            VALUE "LegalCopyright", "Copyright (c) 2026 ZUIXIIDE. All Rights Reserved.\0"
+            VALUE "OriginalFilename", "TOCOperatorConsole.exe\0"
+            VALUE "ProductName", "TOC Operator Console\0"
+            VALUE "ProductVersion", "1.0.0\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END

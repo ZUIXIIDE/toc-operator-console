@@ -1,0 +1,16 @@
+[package]
+name = "operator-console"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "TOCOperatorConsole"
+path = "src/main.rs"
+
+[dependencies]
+operator-ipc = { path = "../operator-ipc" }
+serde.workspace = true
+serde_json.workspace = true
+eframe = "0.29"
+egui = "0.29"
+image-webp = "0.2"

@@ -1,0 +1,15 @@
+[package]
+name = "operator-bridge"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+name = "ron_operator_bridge"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+operator-ipc = { path = "../operator-ipc" }
+serde.workspace = true
+serde_json.workspace = true
+windows.workspace = true
+retour = "0.3"
